@@ -137,7 +137,7 @@ const resultadosPaginados = resultados.slice(
     </button>
 
     <span>
-      Página {paginaVisible} de {totalPaginas}
+     {`Página ${paginaVisible} de ${totalPaginas}`}
     </span>
 
     <button
